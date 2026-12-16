@@ -2,6 +2,15 @@
 
 Jede veröffentlichte Version steht hier und als Release auf GitHub. Die Versionsnummer ist in der App (Editor, oben neben dem Namen), im Installer, im Release-Namen und auf der Website dieselbe.
 
+## 1.2.0 (2026-12-17)
+
+- Aufteilung in zwei Versionen. Die Hauptversion (`Phock-Setup.exe`, `Phock.exe`) enthält die Discord-Anbindung nicht mehr. Die Zusatzversion `Phock-Discord-Setup.exe` enthält sie weiterhin.
+- Grund: Discord hat die Freigabe der Scopes rpc, rpc.voice.read und rpc.voice.write für Phock am 2026-12-16 abgelehnt (Ticket 70669057). Ohne diese Freigabe funktioniert die direkte Discord-Steuerung nur für den App-Besitzer und eingetragene Tester.
+- Hauptversion: Im Editor gibt es statt der Discord-Tasten die Bibliothekseinträge "Mute (Kürzel)" und "Full Mute (Kürzel)". Sie senden Strg+Umschalt+M beziehungsweise Strg+Umschalt+D. Dasselbe Kürzel trägst du in Discord unter Einstellungen, Tastenbelegungen ein. Ein Button "Discord" in der Kopfleiste und der Aktionstyp "Discord" entfallen. Bereits angelegte Discord-Tasten melden einen Hinweis statt zu schalten.
+- Zusatzversion: Die Discord-Dialogtexte sagen jetzt, dass außer Testern eine eigene Discord-App nötig ist. Anleitung: [DISCORD.md](DISCORD.md).
+- Beide Versionen tragen dieselbe Versionsnummer und installieren in denselben Ordner. Wer die andere Version installiert, ersetzt die bisherige. Profile und Einstellungen bleiben erhalten.
+- Getestet: Beide Builds starten unter Wine, die Hauptversion meldet "discord: false" und lehnt Discord-Aufrufe ab, die Zusatzversion meldet "discord: true". Nicht getestet: Installation und Start auf echtem Windows, Hotkey-Tasten mit echtem Discord, Discord-Anbindung mit fremder eigener Discord-App.
+
 ## 1.1.1 (2026-12-16)
 
 - Start: Der Installer legt Phock jetzt als entpackten Ordner ab, statt eine einzelne 220-MB-Datei bei jedem Start erst zu entpacken. Das war der wahrscheinliche Grund für 20 bis 30 Sekunden Startzeit. Unter Wine startet der Server in etwa einer Sekunde; die Zeit auf echtem Windows ist ungemessen.
