@@ -2,6 +2,15 @@
 
 Jede veröffentlichte Version steht hier und als Release auf GitHub. Die Versionsnummer ist in der App (Editor, oben neben dem Namen), im Installer, im Release-Namen und auf der Website dieselbe.
 
+## 1.1.1 (2026-12-16)
+
+- Start: Der Installer legt Phock jetzt als entpackten Ordner ab, statt eine einzelne 220-MB-Datei bei jedem Start erst zu entpacken. Das war der wahrscheinliche Grund für 20 bis 30 Sekunden Startzeit. Unter Wine startet der Server in etwa einer Sekunde; die Zeit auf echtem Windows ist ungemessen.
+- Discord: Wird "Client-ID" im Editor geleert, wird auch ein altes gespeichertes Secret verworfen, damit nicht versehentlich der alte Ablauf läuft.
+- Discord: Ohne gespeicherten Zugang öffnet die Statusabfrage keine Verbindung zu Discord mehr.
+- Discord: Fehlermeldungen nennen jetzt den Schritt (Autorisierung, Token-Austausch oder Anmeldung). Die Schritte mit Zeitstempel stehen in %APPDATA%\Phock\discord.log (keine Tokens).
+- Gemeldeter Fehler "Invalid Scope": Ursache nicht belegt. Die Scopes rpc, rpc.voice.read und rpc.voice.write werden von Discord bei der Autorisierung für das Konto des Besitzers angezeigt. Ob der Fehler beim Token-Austausch ohne Secret oder bei der Anmeldung entsteht, zeigt erst die Schrittangabe im neuen Build.
+- Die einzelne Programmdatei Phock.exe bleibt als portable Variante, startet aber weiter langsamer, weil sie sich bei jedem Start entpackt.
+
 ## 1.1.0 (2026-12-16)
 
 - Discord: Phock bringt seine eigene Discord-App mit. Nutzer müssen keine Client-ID und kein Client-Secret mehr eintragen. Beim Verbinden zeigt Discord die Zustimmungsanfrage, danach gilt sie für diesen Account.
