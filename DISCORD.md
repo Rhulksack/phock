@@ -9,6 +9,13 @@ Phock gibt es in zwei Versionen mit derselben Versionsnummer.
 
 Warum zwei Versionen: Discord vergibt die Rechte für die direkte Steuerung (rpc, rpc.voice.read, rpc.voice.write) nicht allgemein. Der Freigabeantrag für Phock wurde am 2026-12-16 abgelehnt. Mit einer eigenen Discord-App bist du selbst Besitzer und darfst die Rechte für dein Konto nutzen.
 
+## Download
+
+- Hauptversion: [Phock-Setup.exe](https://github.com/Rhulksack/phock/releases/latest/download/Phock-Setup.exe)
+- Zusatzversion mit Discord: [Phock-Discord-Setup.exe](https://github.com/Rhulksack/phock/releases/latest/download/Phock-Discord-Setup.exe)
+
+Die Dateien sind nicht signiert, Windows kann beim ersten Start warnen. Prüfsummen stehen in der [Release-Beschreibung](https://github.com/Rhulksack/phock/releases/latest).
+
 ## Einfache Variante: Tastenkürzel (Hauptversion)
 
 1. Im Phock-Editor in der Bibliothek unter "Discord (Tastenkürzel)" die Tasten "Mute (Kürzel)" und "Full Mute (Kürzel)" auf dein Profil ziehen.
@@ -23,7 +30,7 @@ Das Kürzel schaltet um. Phock kennt den echten Zustand in Discord nicht, die Ta
 2. Auf discord.com/developers/applications "New Application" wählen, Namen vergeben.
 3. Links auf OAuth2. Unter Redirects `http://localhost` eintragen und speichern.
 4. Auf derselben Seite die Client ID kopieren. Bei Client Secret "Reset Secret" wählen und den Wert kopieren.
-5. Im Phock-Editor oben auf Discord klicken, "Eigene Discord-App eintragen" öffnen, Client-ID und Client-Secret einfügen, "Speichern & verbinden" wählen.
+5. Im Phock-Editor oben auf Discord klicken (die Schritte stehen dort auch in der App), Client-ID und Client-Secret einfügen, "Speichern & verbinden" wählen.
 6. In Discord erscheint die Anfrage. "Autorisieren" klicken.
 7. Aus der Bibliothek, Abschnitt "Discord", Mute, Teilnehmer und Full Mute auf das Profil ziehen.
 

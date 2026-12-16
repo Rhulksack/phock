@@ -2,6 +2,13 @@
 
 Jede veröffentlichte Version steht hier und als Release auf GitHub. Die Versionsnummer ist in der App (Editor, oben neben dem Namen), im Installer, im Release-Namen und auf der Website dieselbe.
 
+## 1.2.1 (2026-12-17)
+
+- Zusatzversion: Der Discord-Dialog in der App erklärt jetzt Schritt für Schritt, wie man eine eigene Discord-App anlegt und Client-ID und Client-Secret einträgt. Der alte Satz "Eine eigene Discord-App ist nicht nötig" ist entfernt, er stimmte nicht mehr.
+- Die Anleitung [DISCORD.md](DISCORD.md) enthält jetzt die Download-Links, die Website einen Download-Link für die Zusatzversion.
+- Sonst unverändert gegenüber 1.2.0. Die Hauptversion trägt dieselbe Versionsnummer, der Dialog ist dort ausgeblendet.
+- Nicht getestet: Installation auf echtem Windows, Verbindung mit einer fremden eigenen Discord-App.
+
 ## 1.2.0 (2026-12-17)
 
 - Aufteilung in zwei Versionen. Die Hauptversion (`Phock-Setup.exe`, `Phock.exe`) enthält die Discord-Anbindung nicht mehr. Die Zusatzversion `Phock-Discord-Setup.exe` enthält sie weiterhin.
